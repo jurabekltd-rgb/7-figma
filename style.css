@@ -1,0 +1,77 @@
+@import url(https://fonts.googleapis.com/css2?family=Open+Sans:wght@100;200;300;400;500;600;800&display=swap);
+
+body {
+  font-family: 'Open Sans', sans-serif;
+}
+* {
+margin: 0;
+padding: 0;
+box-sizing: border-box;
+}
+.sctn {
+    width: 60%;
+    height: 600px;
+    padding-left: 50px;
+    padding-right: 50px;
+    margin: 0 auto;
+    box-shadow: rgba(0, 0, 0, 0.16) 0px 1px 4px;
+    margin-top: 50px;
+    
+    
+}
+.h12 {
+    text-align: center;
+}
+.h12::after{
+    content:"✨"
+}
+.h12::before{
+    content: "✨";
+}
+.sctn p::first-letter{
+color: red;
+
+}
+.urlLi li:first-child {
+    color: green;
+}
+.urlLi li:nth-child(2){
+    background-color: yellow;
+}
+.urlLi li:last-child{
+    color: red;
+}
+.img {
+    width: 200px;
+    color: red;
+}
+.img:hover{
+    width: 300px;
+}
+#texta{
+    width: 500px;
+}
+#texta::placeholder{
+    color: red;
+    font-style: italic;
+    padding: 10px;
+ 
+}
+#texta:focus{
+    outline: none;
+    color: red;
+    border: 3px solid red;
+}
+.btTn {
+    background-color: gray;
+    width: 100px;
+    height: 20px;
+    border-radius: 4px;
+    font-size: 10px;
+}
+.btTn:hover{
+    background-color: red;
+}
+.btTn:active{
+    background-color: blue;
+}
